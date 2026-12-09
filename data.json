@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-09T02:38:27.554938Z",
+  "actualitzat": "2026-12-09T03:10:36.138283Z",
   "embassaments": [
     {
       "nom": "La Baells",
@@ -18,8 +18,8 @@
         "lon": 1.598937
       },
       "capacitat_hm3": 71.56,
-      "volum_hm3": 62.668,
-      "pct_omplim": 87.574
+      "volum_hm3": 62.671,
+      "pct_omplim": 87.578
     },
     {
       "nom": "Sant Ponç",
@@ -45,9 +45,9 @@
         "ALERTA": 56.0,
         "ALERTA_MAXIMA": 145
       },
-      "cabal_actual": 0.968,
-      "ultima_dada_api": "09/12/2026T02:35:00",
-      "timestamp_fitxer": "2026-12-09T03:38:00",
+      "cabal_actual": 0.966,
+      "ultima_dada_api": "09/12/2026T02:55:00",
+      "timestamp_fitxer": "2026-12-09T04:10:00",
       "prediccions": [
         {
           "hores_vista": 1,
@@ -105,9 +105,9 @@
         "ALERTA": 65,
         "ALERTA_MAXIMA": 280
       },
-      "cabal_actual": 5.515,
-      "ultima_dada_api": "09/12/2026T02:35:00",
-      "timestamp_fitxer": "2026-12-09T03:38:00",
+      "cabal_actual": 5.513,
+      "ultima_dada_api": "09/12/2026T02:50:00",
+      "timestamp_fitxer": "2026-12-09T04:10:00",
       "prediccions": [
         {
           "hores_vista": 1,
