@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-09T18:23:39.320497Z",
+  "actualitzat": "2026-12-09T18:54:57.457877Z",
   "embassaments": [
     {
       "nom": "La Baells",
@@ -18,8 +18,8 @@
         "lon": 1.598937
       },
       "capacitat_hm3": 71.56,
-      "volum_hm3": 62.651,
-      "pct_omplim": 87.55
+      "volum_hm3": 62.649,
+      "pct_omplim": 87.548
     },
     {
       "nom": "Sant Ponç",
@@ -45,48 +45,48 @@
         "ALERTA": 56.0,
         "ALERTA_MAXIMA": 145
       },
-      "cabal_actual": 1.135,
-      "ultima_dada_api": "09/12/2026T18:15:00",
-      "timestamp_fitxer": "2026-12-09T19:23:00",
+      "cabal_actual": 1.129,
+      "ultima_dada_api": "09/12/2026T18:45:00",
+      "timestamp_fitxer": "2026-12-09T19:54:00",
       "prediccions": [
         {
           "hores_vista": 1,
-          "hora_prediccio": "20:00",
-          "cabal_m3s": 1.1,
+          "hora_prediccio": "20:30",
+          "cabal_m3s": 1.12,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 2,
-          "hora_prediccio": "21:00",
-          "cabal_m3s": 1.02,
+          "hora_prediccio": "21:30",
+          "cabal_m3s": 1.01,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 3,
-          "hora_prediccio": "22:00",
+          "hora_prediccio": "22:30",
           "cabal_m3s": 1.18,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 4,
-          "hora_prediccio": "23:00",
+          "hora_prediccio": "23:30",
           "cabal_m3s": 1.12,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 5,
-          "hora_prediccio": "2026-12-10",
+          "hora_prediccio": "00:30",
           "cabal_m3s": 0.8,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 6,
-          "hora_prediccio": "01:00",
+          "hora_prediccio": "01:30",
           "cabal_m3s": 1.06,
           "model": "M7",
           "risc": "NORMAL"
@@ -105,48 +105,48 @@
         "ALERTA": 65,
         "ALERTA_MAXIMA": 280
       },
-      "cabal_actual": 6.281,
-      "ultima_dada_api": "09/12/2026T18:20:00",
-      "timestamp_fitxer": "2026-12-09T19:23:00",
+      "cabal_actual": 6.271,
+      "ultima_dada_api": "09/12/2026T18:45:00",
+      "timestamp_fitxer": "2026-12-09T19:54:00",
       "prediccions": [
         {
           "hores_vista": 1,
-          "hora_prediccio": "20:00",
-          "cabal_m3s": 6.28,
+          "hora_prediccio": "20:30",
+          "cabal_m3s": 6.2,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 2,
-          "hora_prediccio": "21:00",
+          "hora_prediccio": "21:30",
           "cabal_m3s": 5.93,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 3,
-          "hora_prediccio": "22:00",
-          "cabal_m3s": 6.3,
+          "hora_prediccio": "22:30",
+          "cabal_m3s": 6.07,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 4,
-          "hora_prediccio": "23:00",
+          "hora_prediccio": "23:30",
           "cabal_m3s": 6.27,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 5,
-          "hora_prediccio": "2026-12-10",
-          "cabal_m3s": 6.2,
+          "hora_prediccio": "00:30",
+          "cabal_m3s": 6.08,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 6,
-          "hora_prediccio": "01:00",
+          "hora_prediccio": "01:30",
           "cabal_m3s": 6.78,
           "model": "M7",
           "risc": "NORMAL"
