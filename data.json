@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-18T02:27:50.841728Z",
+  "actualitzat": "2026-12-18T02:58:24.129706Z",
   "embassaments": [
     {
       "nom": "La Baells",
@@ -18,8 +18,8 @@
         "lon": 1.598937
       },
       "capacitat_hm3": 71.56,
-      "volum_hm3": 62.846,
-      "pct_omplim": 87.823
+      "volum_hm3": 62.836,
+      "pct_omplim": 87.809
     },
     {
       "nom": "Sant Ponç",
@@ -28,8 +28,8 @@
         "lon": 1.605414
       },
       "capacitat_hm3": 24.49,
-      "volum_hm3": 20.847,
-      "pct_omplim": 85.404
+      "volum_hm3": 20.837,
+      "pct_omplim": 85.363
     }
   ],
   "punts": [
@@ -45,51 +45,51 @@
         "ALERTA": 56.0,
         "ALERTA_MAXIMA": 145
       },
-      "cabal_actual": 4.823,
-      "ultima_dada_api": "18/12/2026T02:20:00",
-      "timestamp_fitxer": "2026-12-18T03:27:00",
+      "cabal_actual": 4.786,
+      "ultima_dada_api": "18/12/2026T02:45:00",
+      "timestamp_fitxer": "2026-12-18T03:58:00",
       "prediccions": [
         {
           "hores_vista": 1,
-          "hora_prediccio": "04:00",
+          "hora_prediccio": "04:30",
           "cabal_m3s": 5.0,
           "model": "M7",
           "risc": "ALERTA"
         },
         {
           "hores_vista": 2,
-          "hora_prediccio": "05:00",
+          "hora_prediccio": "05:30",
           "cabal_m3s": 3.37,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 3,
-          "hora_prediccio": "06:00",
+          "hora_prediccio": "06:30",
           "cabal_m3s": 3.1,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 4,
-          "hora_prediccio": "07:00",
+          "hora_prediccio": "07:30",
           "cabal_m3s": 2.63,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 5,
-          "hora_prediccio": "08:00",
+          "hora_prediccio": "08:30",
           "cabal_m3s": 2.16,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 6,
-          "hora_prediccio": "09:00",
-          "cabal_m3s": 3.56,
+          "hora_prediccio": "09:30",
+          "cabal_m3s": 3.48,
           "model": "M7",
-          "risc": "ALERTA"
+          "risc": "NORMAL"
         }
       ]
     },
@@ -105,48 +105,48 @@
         "ALERTA": 65,
         "ALERTA_MAXIMA": 280
       },
-      "cabal_actual": 24.633,
-      "ultima_dada_api": "18/12/2026T02:20:00",
-      "timestamp_fitxer": "2026-12-18T03:27:00",
+      "cabal_actual": 24.767,
+      "ultima_dada_api": "18/12/2026T02:50:00",
+      "timestamp_fitxer": "2026-12-18T03:58:00",
       "prediccions": [
         {
           "hores_vista": 1,
-          "hora_prediccio": "04:00",
+          "hora_prediccio": "04:30",
           "cabal_m3s": 24.13,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 2,
-          "hora_prediccio": "05:00",
-          "cabal_m3s": 22.27,
+          "hora_prediccio": "05:30",
+          "cabal_m3s": 20.56,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 3,
-          "hora_prediccio": "06:00",
-          "cabal_m3s": 20.43,
+          "hora_prediccio": "06:30",
+          "cabal_m3s": 17.41,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 4,
-          "hora_prediccio": "07:00",
-          "cabal_m3s": 22.25,
+          "hora_prediccio": "07:30",
+          "cabal_m3s": 19.35,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 5,
-          "hora_prediccio": "08:00",
-          "cabal_m3s": 14.26,
+          "hora_prediccio": "08:30",
+          "cabal_m3s": 15.18,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 6,
-          "hora_prediccio": "09:00",
+          "hora_prediccio": "09:30",
           "cabal_m3s": 12.95,
           "model": "M7",
           "risc": "NORMAL"
