@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-21T04:12:28.968614Z",
+  "actualitzat": "2026-12-21T04:43:01.249273Z",
   "embassaments": [
     {
       "nom": "La Baells",
@@ -18,8 +18,8 @@
         "lon": 1.598937
       },
       "capacitat_hm3": 71.56,
-      "volum_hm3": 62.927,
-      "pct_omplim": 87.936
+      "volum_hm3": 62.934,
+      "pct_omplim": 87.946
     },
     {
       "nom": "Sant Ponç",
@@ -28,8 +28,8 @@
         "lon": 1.605414
       },
       "capacitat_hm3": 24.49,
-      "volum_hm3": 20.621,
-      "pct_omplim": 84.478
+      "volum_hm3": 20.616,
+      "pct_omplim": 84.457
     }
   ],
   "punts": [
@@ -45,49 +45,49 @@
         "ALERTA": 56.0,
         "ALERTA_MAXIMA": 145
       },
-      "cabal_actual": 0.982,
-      "ultima_dada_api": "21/12/2026T04:00:00",
-      "timestamp_fitxer": "2026-12-21T05:12:00",
+      "cabal_actual": 0.97,
+      "ultima_dada_api": "21/12/2026T04:35:00",
+      "timestamp_fitxer": "2026-12-21T05:42:00",
       "prediccions": [
         {
           "hores_vista": 1,
-          "hora_prediccio": "06:00",
-          "cabal_m3s": 1.07,
+          "hora_prediccio": "06:30",
+          "cabal_m3s": 1.06,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 2,
-          "hora_prediccio": "07:00",
+          "hora_prediccio": "07:30",
           "cabal_m3s": 1.02,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 3,
-          "hora_prediccio": "08:00",
+          "hora_prediccio": "08:30",
           "cabal_m3s": 1.2,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 4,
-          "hora_prediccio": "09:00",
+          "hora_prediccio": "09:30",
           "cabal_m3s": 1.05,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 5,
-          "hora_prediccio": "10:00",
-          "cabal_m3s": 0.8,
+          "hora_prediccio": "10:30",
+          "cabal_m3s": 0.79,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 6,
-          "hora_prediccio": "11:00",
-          "cabal_m3s": 1.07,
+          "hora_prediccio": "11:30",
+          "cabal_m3s": 0.97,
           "model": "M7",
           "risc": "NORMAL"
         }
@@ -105,48 +105,48 @@
         "ALERTA": 65,
         "ALERTA_MAXIMA": 280
       },
-      "cabal_actual": 6.986,
-      "ultima_dada_api": "21/12/2026T04:05:00",
-      "timestamp_fitxer": "2026-12-21T05:12:00",
+      "cabal_actual": 7.032,
+      "ultima_dada_api": "21/12/2026T04:35:00",
+      "timestamp_fitxer": "2026-12-21T05:42:00",
       "prediccions": [
         {
           "hores_vista": 1,
-          "hora_prediccio": "06:00",
-          "cabal_m3s": 6.77,
+          "hora_prediccio": "06:30",
+          "cabal_m3s": 6.78,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 2,
-          "hora_prediccio": "07:00",
+          "hora_prediccio": "07:30",
           "cabal_m3s": 7.03,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 3,
-          "hora_prediccio": "08:00",
-          "cabal_m3s": 7.56,
+          "hora_prediccio": "08:30",
+          "cabal_m3s": 7.55,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 4,
-          "hora_prediccio": "09:00",
-          "cabal_m3s": 7.11,
+          "hora_prediccio": "09:30",
+          "cabal_m3s": 7.5,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 5,
-          "hora_prediccio": "10:00",
-          "cabal_m3s": 6.55,
+          "hora_prediccio": "10:30",
+          "cabal_m3s": 6.65,
           "model": "M7",
           "risc": "NORMAL"
         },
         {
           "hores_vista": 6,
-          "hora_prediccio": "11:00",
+          "hora_prediccio": "11:30",
           "cabal_m3s": 6.93,
           "model": "M7",
           "risc": "NORMAL"
