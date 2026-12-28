@@ -1,5 +1,5 @@
 {
-  "actualitzat": "2026-12-28T02:30:42.953292Z",
+  "actualitzat": "2026-12-28T03:01:15.150526Z",
   "embassaments": [
     {
       "nom": "La Baells",
@@ -8,8 +8,8 @@
         "lon": 1.880073
       },
       "capacitat_hm3": 108.71,
-      "volum_hm3": 96.224,
-      "pct_omplim": 88.514
+      "volum_hm3": null,
+      "pct_omplim": null
     },
     {
       "nom": "La Llosa del Cavall",
@@ -18,8 +18,8 @@
         "lon": 1.598937
       },
       "capacitat_hm3": 71.56,
-      "volum_hm3": 62.812,
-      "pct_omplim": 87.775
+      "volum_hm3": null,
+      "pct_omplim": null
     },
     {
       "nom": "Sant Ponç",
@@ -28,8 +28,8 @@
         "lon": 1.605414
       },
       "capacitat_hm3": 24.49,
-      "volum_hm3": 20.324,
-      "pct_omplim": 83.261
+      "volum_hm3": null,
+      "pct_omplim": null
     }
   ],
   "punts": [
@@ -45,9 +45,9 @@
         "ALERTA": 56.0,
         "ALERTA_MAXIMA": 145
       },
-      "cabal_actual": 0.736,
-      "ultima_dada_api": "28/12/2026T02:20:00",
-      "timestamp_fitxer": "2026-12-28T03:30:00",
+      "cabal_actual": null,
+      "ultima_dada_api": null,
+      "timestamp_fitxer": "2026-12-28T04:01:00",
       "prediccions": [
         {
           "hores_vista": 1,
@@ -105,9 +105,9 @@
         "ALERTA": 65,
         "ALERTA_MAXIMA": 280
       },
-      "cabal_actual": 5.484,
-      "ultima_dada_api": "28/12/2026T02:20:00",
-      "timestamp_fitxer": "2026-12-28T03:30:00",
+      "cabal_actual": null,
+      "ultima_dada_api": null,
+      "timestamp_fitxer": "2026-12-28T04:01:00",
       "prediccions": [
         {
           "hores_vista": 1,
